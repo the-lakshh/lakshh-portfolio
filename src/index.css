@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-pixel: "Press Start 2P", "Courier New", monospace;
+    --font-vt: "VT323", "Courier New", monospace;
+    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: #0f172a;
+    color: #f8fafc;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.font-vt {
+  font-family: var(--font-vt);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Crisp voxel-style borders without rounded pill clutter */
+.voxel-panel {
+  border: 2px solid #334155;
+  box-shadow: 0 4px 0 #020617;
+}
+
+.voxel-btn {
+  border: 2px solid rgba(15, 23, 42, 0.9);
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.28), inset 0 2px 0 rgba(255, 255, 255, 0.22);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease, opacity 150ms ease;
+}
+
+.voxel-btn:active {
+  transform: translateY(2px);
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.28);
+}
+
+/* Compact HUD control buttons (~28-32px high, 12px pixel font, 55% opacity -> 100% on hover/focus) */
+.hud-btn {
+  height: 30px;
+  font-family: var(--font-pixel);
+  font-size: 12px;
+  line-height: 1;
+  background-color: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1.5px solid rgba(148, 163, 184, 0.45);
+  color: #f8fafc;
+  opacity: 0.78;
+  transition: opacity 150ms ease, background-color 150ms ease, border-color 150ms ease;
+}
+
+.hud-btn:hover,
+.hud-btn:focus-visible {
+  opacity: 1;
+  background-color: rgba(15, 23, 42, 1);
+  border-color: #2dd4bf;
+  outline: 2px solid #2dd4bf;
+  outline-offset: 1px;
+}
+
+.hud-btn-active {
+  opacity: 1;
+  background-color: rgba(13, 148, 136, 0.92);
+  border-color: #5eead4;
+  color: #ffffff;
+}
+
+/* Hide scrollbars cleanly for horizontal single-row HUD on narrow viewports */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Seamless horizontal marquee for Recruiter Mode Events strip */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.events-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 46s linear infinite;
+}
+
+.events-marquee-container:hover .events-marquee-track,
+.events-marquee-container:focus-within .events-marquee-track,
+.events-marquee-paused .events-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Voxel Confetti fall animation */
+@keyframes voxel-confetti {
+  0% {
+    transform: translateY(-10px) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(220px) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+.confetti-piece {
+  animation: voxel-confetti 1.1s cubic-bezier(0.2, 0.8, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .events-marquee-track {
+    animation: none !important;
+    width: auto;
+  }
+  .events-marquee-duplicate {
+    display: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
