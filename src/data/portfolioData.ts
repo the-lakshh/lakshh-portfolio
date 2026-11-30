@@ -97,8 +97,8 @@ export interface AchievementItem {
   details: string;
 }
 
-export const RESUME_PDF_PATH = '/assets/aistudio/Lakshmi_M_SDE_573194ca.pdf';
-export const HERO_PHOTO_PATH = '/assets/aistudio/image_8b7cd170.png';
+export const RESUME_PDF_PATH = 'assets/files/Lakshmi_M_SDE_573194ca.pdf';
+export const HERO_PHOTO_PATH = 'assets/files/image_8b7cd170.png';
 
 export const PROFILE = {
   name: 'Lakshmi M',
@@ -556,14 +556,14 @@ export const CERTIFICATES: CertificateItem[] = [
     title: 'Certificate of Internship Completion — IEEE CS IAMPro’25',
     issuer: 'IEEE Computer Society Bangalore Chapter',
     date: '01 Apr 2025 – 30 Sep 2025 (6 Months)',
-    dataUri: '/assets/aistudio/image_3d617f99.png',
+    dataUri: 'assets/files/image_3d617f99.png',
   },
   {
     id: 'cert-gsa',
     title: 'Certificate of Participation — Google Student Ambassador Program',
     issuer: 'Google Gemini · Communique',
     date: '31 Dec 2025',
-    dataUri: '/assets/aistudio/image_600bb788.png',
+    dataUri: 'assets/files/image_600bb788.png',
   },
 ];
 
@@ -692,7 +692,7 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     role: 'IEEE Student Speaker',
     caption:
       'Took the stage to convince a full hall why IEEE is worth joining. Nervous at the start, no notes by the end.',
-    dataUri: '/assets/aistudio/image_7a6d6df3.png',
+    dataUri: 'assets/files/image_7a6d6df3.png',
   },
   {
     id: 'photo-mysuru-hack',
@@ -701,7 +701,7 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     datePlace: 'Mysuru · 8-Hour Sprint',
     role: 'Full-Stack Builder',
     caption: 'Eight hours, one idea, one demo. Learned to ship before perfecting.',
-    dataUri: '/assets/aistudio/image_ecc1aad0.png',
+    dataUri: 'assets/files/image_ecc1aad0.png',
   },
   {
     id: 'photo-soft-skills',
@@ -711,7 +711,7 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     role: 'Presenter & Communicator',
     caption:
       'Communication, teamwork and thinking on my feet: the skills no compiler checks.',
-    dataUri: '/assets/aistudio/image_d8d99f4f.png',
+    dataUri: 'assets/files/image_d8d99f4f.png',
   },
   {
     id: 'photo-dharwad-hack',
@@ -721,7 +721,7 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     role: 'Code Battle 2K25 Explorer',
     caption:
       'As a beginner, my team and I explored Dharwad just as much as the hackathon—learning by showing up and building together.',
-    dataUri: '/assets/aistudio/image_c98fb13e.png',
+    dataUri: 'assets/files/image_c98fb13e.png',
   },
   {
     id: 'photo-ieee-day',
@@ -730,7 +730,7 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     datePlace: 'ATMECE Student Branch, Mysuru',
     role: 'IEEE ATMECE Team Member',
     caption: 'Worked with the IEEE ATMECE team to pull off a successful celebration together.',
-    dataUri: '/assets/aistudio/image_60cc41f2.png',
+    dataUri: 'assets/files/image_60cc41f2.png',
   },
   {
     id: 'photo-shivamogga',
@@ -739,7 +739,7 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     datePlace: 'JNNCE, Shivamogga · Yugma Techfest 1.0 (2025)',
     role: 'Treasure Hunt Round 1 Qualifier',
     caption: 'My friend and I cleared Treasure Hunt Round 1 in Shivamogga—pure teamwork under the clock.',
-    dataUri: '/assets/aistudio/image_2dd18c5a.png',
+    dataUri: 'assets/files/image_2dd18c5a.png',
   },
   {
     id: 'photo-bts-2025',
@@ -749,7 +749,7 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     role: 'Futurise Summit Attendee',
     caption:
       'Walked the Futurise expo floor at BIEC and saw firsthand how production AI and cloud teams scale ideas.',
-    dataUri: '/assets/aistudio/image_660450ad.png',
+    dataUri: 'assets/files/image_660450ad.png',
   },
   {
     id: 'photo-gemini-cli',
@@ -759,7 +759,7 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     role: 'Google Student Ambassador',
     caption:
       'Grabbed the stage to lead the hands-on Gemini CLI workshop—and that is where the speech came in too.',
-    dataUri: '/assets/aistudio/image_50463ad4.png',
+    dataUri: 'assets/files/image_50463ad4.png',
   },
   {
     id: 'photo-ieee-annual',
@@ -769,7 +769,7 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     role: 'ATMECE IEEE Volunteer',
     caption:
       'Stood among IEEE volunteers from across the region and saw how big the community really is.',
-    dataUri: '/assets/aistudio/image_efa171a6.png',
+    dataUri: 'assets/files/image_efa171a6.png',
   },
   {
     id: 'photo-iisc',
@@ -779,7 +779,7 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     role: 'Research Explorer',
     caption:
       'Walked through real research labs and came away wanting to build things that matter.',
-    dataUri: '/assets/aistudio/image_25db6e7a.png',
+    dataUri: 'assets/files/image_25db6e7a.png',
   },
 ];
 
